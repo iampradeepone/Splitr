@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long-press the Splitr icon: add an expense, scan to join, or settle up -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="add_expense"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_add"
+        android:shortcutShortLabel="@string/shortcut_add_short"
+        android:shortcutLongLabel="@string/shortcut_add_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="splitr://shortcut/add"
+            android:targetPackage="app.splitr"
+            android:targetClass="app.splitr.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="scan_join"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_scan"
+        android:shortcutShortLabel="@string/shortcut_scan_short"
+        android:shortcutLongLabel="@string/shortcut_scan_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="splitr://shortcut/scan"
+            android:targetPackage="app.splitr"
+            android:targetClass="app.splitr.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="settle_up"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_settle"
+        android:shortcutShortLabel="@string/shortcut_settle_short"
+        android:shortcutLongLabel="@string/shortcut_settle_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="splitr://shortcut/settle"
+            android:targetPackage="app.splitr"
+            android:targetClass="app.splitr.MainActivity" />
+    </shortcut>
+</shortcuts>

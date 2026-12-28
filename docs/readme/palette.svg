@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-label="Splitr colours: Forest, Teal, Honey, Paper, Mint and Coral">
+<rect x="0.0" y="0" width="203.33333333333334" height="150" rx="22" fill="#0B3C36"/>
+<text x="22.0" y="100" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#F7F2ED">Forest</text>
+<text x="22.0" y="126" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#F7F2ED" opacity=".75">#0B3C36</text>
+<rect x="215.33333333333334" y="0" width="203.33333333333334" height="150" rx="22" fill="#0B7577"/>
+<text x="237.33333333333334" y="100" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#F7F2ED">Teal</text>
+<text x="237.33333333333334" y="126" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#F7F2ED" opacity=".75">#0B7577</text>
+<rect x="430.6666666666667" y="0" width="203.33333333333334" height="150" rx="22" fill="#FCE7B6"/>
+<text x="452.6666666666667" y="100" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#0B3C36">Honey</text>
+<text x="452.6666666666667" y="126" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#0B3C36" opacity=".75">#FCE7B6</text>
+<rect x="646.0" y="0" width="203.33333333333334" height="150" rx="22" fill="#F7F2ED" stroke="#E0D5CB"/>
+<text x="668.0" y="100" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1B1D1C">Paper</text>
+<text x="668.0" y="126" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1B1D1C" opacity=".75">#F7F2ED</text>
+<rect x="861.3333333333334" y="0" width="203.33333333333334" height="150" rx="22" fill="#A8DDCF"/>
+<text x="883.3333333333334" y="100" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#0B3C36">Mint</text>
+<text x="883.3333333333334" y="126" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#0B3C36" opacity=".75">#A8DDCF</text>
+<rect x="1076.6666666666667" y="0" width="203.33333333333334" height="150" rx="22" fill="#FF7163"/>
+<text x="1098.6666666666667" y="100" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1B1D1C">Coral</text>
+<text x="1098.6666666666667" y="126" font-family="Poppins, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#1B1D1C" opacity=".75">#FF7163</text>
+</svg>

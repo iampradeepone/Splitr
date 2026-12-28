@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night Porcelain: the window and launch splash match dark mode. -->
+    <color name="porcelain">#FF081113</color>
+    <color name="ink">#FF093A3E</color>
+</resources>

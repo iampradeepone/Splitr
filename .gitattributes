@@ -1,0 +1,8 @@
+# Normalise line endings; keep the Unix wrapper script runnable on every platform.
+* text=auto eol=lf
+*.bat text eol=crlf
+gradlew text eol=lf
+*.jar binary
+*.png binary
+*.webp binary
+*.jpg binary

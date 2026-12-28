@@ -1,0 +1,78 @@
+# ---- Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
+
+# ---- Local configuration (SDK path, signing secrets)
+local.properties
+keystore.properties
+signing.properties
+secrets.properties
+
+# ---- Signing keys and keystores (never commit these)
+*.jks
+*.keystore
+*.p12
+*.pem
+google-services.json
+
+# ---- Android Studio / IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+
+# ---- Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+/app/release/
+# The release APK friends download (Invite friends links to it)
+!releases/Splitr.apk
+
+# ---- Logs, crash dumps and profiling
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# ---- Lint and test reports
+lint-results*.html
+lint-results*.xml
+lint-baseline.xml
+**/reports/
+
+# ---- OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+*.swp
+*~
+
+# ---- App data you may export while testing (encrypted backups, group files)
+*.splitr
+build/
+*/build/
+.gradle/
+local.properties
+.idea/
+*.iml
+
+# Screenshots from a real phone: real names and amounts
+/docs/RealDevice-screenshots/
+/photo_*.jpg
+/photo_*.jpeg
+/photo_*.png
+
+# Kept on this Mac only
+docs/ui-audit/
+docs/*ref/
