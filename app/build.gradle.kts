@@ -10,13 +10,13 @@ plugins {
 
 android {
     namespace = "app.splitr"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "app.splitr"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 36
+        targetSdk = 36
+        versionCode = 37
         versionName = "1.32"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

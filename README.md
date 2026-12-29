@@ -141,7 +141,7 @@ The tokens live in `ui/theme/Theme.kt`: colours (`C`), the type scale (`T`), spa
 | --- | --- |
 | Android Studio | Ladybug (2024.2) or newer |
 | JDK | 17 |
-| Android SDK | 35 |
+| Android SDK | 36 |
 | Device or emulator | Android 8.0 (API 26) or newer |
 
 **In Android Studio:** open the `Splitr` folder with **File › Open**, wait for Gradle sync, connect a phone (or start an emulator) and press **Run**.
@@ -264,7 +264,7 @@ All user-facing text is in `app/src/main/res/values/strings.xml`.
 | Security | AndroidX Biometric, AES-256-GCM via `javax.crypto` |
 | Build | Android Gradle Plugin 8.7, Gradle 8.10 |
 
-Min SDK 26 · target and compile SDK 35.
+Min SDK 26 · target and compile SDK 36.
 
 <br>
 
